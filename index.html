@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="displayitem()">
+    <main id="display">
+        <header class="topbar">
+            <div class="logo">
+                <span class="logo-mark">S</span>
+                <span>Shop Cart</span>
+            </div>
+            <span class="cart-count">Your Cart</span>
+        </header>
+
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Everyday essentials</p>
+                <h1>Smart shopping made simple</h1>
+                <p class="description">Add the items you need, review your list, and clear it whenever you are ready.</p>
+                <button class="shop-button" type="button">Shop now</button>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=900&q=85" alt="Shopping bags and a shopping cart">
+            </div>
+        </section>
+
+        <section class="cart-panel">
+            <div class="cart-heading">
+                <h2>Your items</h2>
+                <span>Shopping list</span>
+            </div>
+
+            <div class="add-row">
+                <input type="text" id="input" placeholder="Enter an item">
+                <button type="button" onclick="addItem()">Add item</button>
+            </div>
+
+            <div id="displayArea">Your item will show here</div>
+
+            <div class="delete-row">
+                <button type="button" onclick="deleteLast()">Delete item</button>
+                <button type="button" onclick="deleteAll()">Delete all</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
